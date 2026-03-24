@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT школа | Офлайн обучение</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animation.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<!-- ШАПКА С БУРГЕР-МЕНЮ -->
+<header class="header">
+    <div class="container header-container">
+        <div class="logo">TROYAN</div>
+        <nav class="nav" id="nav">
+            <ul class="nav-list">
+                <li><a href="#hero">Главная</a></li>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#courses">Курсы</a></li>
+                <li><a href="#price">Стоимость</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+        </nav>
+        <button class="burger" id="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+</header>
+
+<!-- ГЛАВНЫЙ ЭКРАН (HERO) -->
+<section class="hero" id="hero">
+    <div class="container hero-container">
+        <div class="hero-content">
+            <h1>IT — это здесь и сейчас</h1>
+            <p>Не просто учим, а готовим к профессии. Офлайн-школа программирования с живым общением и реальными проектами.</p>
+            <a href="apply.html" class="btn">Оставить заявку</a>
+        </div>
+    </div>
+</section>
+
+<!-- О НАС -->
+<section class="about" id="about">
+    <div class="container">
+        <h2 class="section-title">О нас</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Мы — офлайн-школа программирования в Краснодаре. Помогаем детям и подросткам войти в IT с нуля, а опытным — прокачать навыки.</p>
+                <p>Живое общение, реальные проекты и дружеская атмосфера — вот что отличает нас от онлайн-курсов.</p>
+            </div>
+            <div class="about-image">
+                <img src="img/onas.webp" alt="" class="about-img">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- НАШИ ПРЕИМУЩЕСТВА -->
+<section class="features" id="features">
+    <div class="container">
+        <h2 class="section-title">Почему мы?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3>Живое общение</h3>
+                <p>Занятия в мини-группах с реальным преподавателем, а не перед экраном.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-code-branch"></i>
+                </div>
+                <h3>Реальные проекты</h3>
+                <p>Студенты создают сайты, игры и приложения с нуля.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-hand-sparkles"></i>
+                </div>
+                <h3>Дружеская атмосфера</h3>
+                <p>Мы создаём среду, в которой хочется учиться и творить.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- КУРСЫ -->
+ <!-- КУРСЫ -->
+<section class="courses" id="courses">
+    <div class="container">
+        <h2 class="section-title">Наши курсы</h2>
+        
+        <div class="courses-grid">
+            <!-- Графический дизайн -->
+            <div class="course-card">
+                <div class="course-image">
+                     <img src="img/course1.jpg" alt="Графический дизайн" class="course-img">
+                </div>
+                <h3>Графический дизайн</h3>
+                <p class="course-desc">С нуля до первых проектов. Возраст 12–16 лет.</p>
+                <p class="course-full"><strong>Что изучаем:</strong> Photoshop, Illustrator, Figma, Blender, Archicad, основы композиции и цвета.</p>
+                <p class="course-price">8 000 ₽/мес</p>
+            </div>
+
+            <!-- Веб-разработка -->
+            <div class="course-card">
+                <div class="course-image">
+                     <img src="img/course2.jpg" alt="Веб-разработка" class="course-img">
+                </div>
+                <h3>Веб-разработка / Fullstack</h3>
+                <p class="course-desc">От простых страниц до интерактивных сервисов.</p>
+                <p class="course-full"><strong>Технологии:</strong> HTML, CSS, JavaScript, Figma, PHP, MySQL, фреймворки и библиотеки.</p>
+                <p class="course-price">8 000 ₽/мес</p>
+            </div>
+
+            <!-- Мобильная разработка -->
+            <div class="course-card">
+                <div class="course-image">
+                     <img src="img/course3.jpg" alt="Разработка приложений" class="course-img">
+                </div>
+                <h3>Разработка приложений </h3>
+                <p class="course-desc">Проектирование программ для различных платформ и применение ИИ.</p>
+                <p class="course-full"><strong>Языки и инструменты:</strong> Python, C++, C#, SQLite, Unity.</p>
+                <p class="course-price">9 000 ₽/мес</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- СТОИМОСТЬ -->
+<section class="price" id="price">
+    <div class="container">
+        <h2 class="section-title">Что по ценам?</h2>
+        <div class="price-grid">
+            <div class="price-card">
+                <h3>Пробное занятие</h3>
+                <p class="price-value">Бесплатно</p>
+                <ul>
+                    <li>Знакомство с преподавателем</li>
+                    <li>Тестирование уровня</li>
+                </ul>
+            </div>
+            <div class="price-card">
+                <h3>Базовый курс</h3>
+                <p class="price-value">8 000 ₽/мес</p>
+                <ul>
+                    <li>2 занятия в неделю</li>
+                    <li>До 8 человек в группе</li>
+                </ul>
+            </div>
+            <div class="price-card">
+                <h3>Годовой абонемент</h3>
+                <p class="price-value">6 000 ₽/мес</p>
+                <ul>
+                    <li>Экономия 20%</li>
+                    <li>Индивидуальный план</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- КОНТАКТЫ -->
+<!-- КОНТАКТЫ -->
+<section class="contact" id="contact">
+    <div class="container">
+        <h2 class="section-title">Связь с нами</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <p><i class="fas fa-map-marker-alt"></i> <strong>Адрес:</strong> г. Краснодар, ул. Проспект Чекистов, 18</p>
+                <p><i class="fas fa-phone-alt"></i> <strong>Телефон:</strong> +7 (XXX) XXX-XX-XX</p>
+                <p><i class="fas fa-envelope"></i> <strong>Email:</strong> project@101school.ru</p>
+            </div>
+            <div class="contact-map">
+                <iframe src="https://yandex.ru/map-widget/v1/?ll=38.975...&z=16" width="100%" height="300" style="border:0;" allowfullscreen=""></iframe>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ПОДВАЛ -->
+<footer class="footer">
+    <div class="container">
+        <p>© 2026 TROYAN. РАБОТА ПО ПРОЕКТНОЙ ДЕЯТЕЛЬНОСТИ. </p>
+    </div>
+</footer>
+
+<!-- СКРИПТ ДЛЯ БУРГЕР-МЕНЮ -->
+<script>
+    const burger = document.getElementById('burger');
+    const nav = document.getElementById('nav');
+
+    // Открытие/закрытие по кнопке бургера
+    burger.addEventListener('click', () => {
+        nav.classList.toggle('active');
+        burger.classList.toggle('active');
+    });
+
+    // Закрытие меню при клике на любую ссылку в меню
+    const navLinks = document.querySelectorAll('.nav-list a');
+    navLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            nav.classList.remove('active');
+            burger.classList.remove('active');
+        });
+    });
+</script>
+
+</body>
+</html>
