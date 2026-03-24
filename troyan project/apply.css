@@ -1,0 +1,128 @@
+/* apply.css — стили только для страницы заявки */
+
+/* Блок-заголовок (как hero, но без лишней анимации) */
+.apply-hero {
+    background-image: linear-gradient(rgba(38, 66, 90, 0.85), rgba(38, 66, 90, 0.85)), url('img/shapka2.webp');
+    background-size: cover;
+    background-position: center;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+.apply-hero .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    padding: 20px;
+}
+
+.apply-hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.apply-hero p {
+    font-size: 18px;
+    color: #ddd;
+}
+
+/* Секция формы */
+.form-section {
+    padding: 80px 0;
+}
+
+.form-card {
+    background: #212a39;
+    padding: 40px;
+    border-radius: 24px;
+    max-width: 700px;
+    margin: 0 auto;
+    box-shadow: 0 20px 30px -10px rgba(0,0,0,0.5);
+    transition: none;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #fff;
+    font-weight: 500;
+}
+
+.form-group i {
+    color: #A8E8F9;
+    margin-right: 8px;
+    width: 20px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 16px;
+    background: #2e3a4b;
+    border: 1px solid #3e4a5c;
+    border-radius: 12px;
+    color: #fff;
+    font-size: 16px;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #A8E8F9;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.submit-btn {
+    background: #CBE857;
+    color: #000;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 40px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    width: 100%;
+}
+
+.submit-btn:hover {
+    background: #d1f33e;
+}
+
+.form-note {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 12px;
+    color: #aaa;
+}
+
+/* Адаптация */
+@media (max-width: 768px) {
+    .apply-hero {
+        min-height: 300px;
+    }
+
+    .apply-hero h1 {
+        font-size: 32px;
+    }
+
+    .form-card {
+        padding: 25px;
+    }
+}

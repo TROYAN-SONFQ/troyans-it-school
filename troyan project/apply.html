@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Запись на курсы | TROYAN</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="apply.css">
+    <link rel="stylesheet" href="animation.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<!-- ШАПКА  -->
+<header class="header">
+    <div class="container header-container">
+        <div class="logo">TROYAN</div>
+        <nav class="nav" id="nav">
+            <ul class="nav-list">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="index.html#about">О нас</a></li>
+                <li><a href="index.html#courses">Курсы</a></li>
+                <li><a href="index.html#price">Стоимость</a></li>
+                <li><a href="index.html#contact">Контакты</a></li>
+            </ul>
+        </nav>
+        <button class="burger" id="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+</header>
+
+<!-- БЛОК ЗАГОЛОВКА (как hero на главной) -->
+<section class="apply-hero">
+    <div class="container hero-content">
+        <h1>Записаться на обучение</h1>
+        <p>Оставьте заявку, и мы свяжемся с вами, чтобы подобрать удобное время и курс</p>
+    </div>
+</section>
+
+<!-- ФОРМА -->
+<section class="form-section">
+    <div class="container">
+        <div class="form-card">
+            <form action="mailto:project@101school.ru" method="post" enctype="text/plain">
+                <div class="form-group">
+                    <label><i class="fas fa-user"></i> Ваше имя</label>
+                    <input type="text" name="Имя" required placeholder="Иван Иванов">
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-phone-alt"></i> Телефон</label>
+                    <input type="tel" name="Телефон" required placeholder="+7 (XXX) XXX-XX-XX">
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-code"></i> Выберите курс</label>
+                    <select name="Курс">
+                        <option value="Графический дизайн">Графический дизайн</option>
+                        <option value="Веб-разработка / Fullstack">Веб-разработка / Fullstack</option>
+                        <option value="Разработка приложений">Разработка приложений</option>
+                        <option value="Не определился">Не определился — нужна консультация</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-comment"></i> Сообщение (необязательно)</label>
+                    <textarea name="Сообщение" placeholder="Напишите, если есть вопросы..."></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Отправить заявку</button>
+            </form>
+            <p class="form-note">Нажимая на кнопку, вы соглашаетесь на обработку персональных данных</p>
+        </div>
+    </div>
+</section>
+
+<!-- ПОДВАЛ -->
+<footer class="footer">
+    <div class="container">
+        <p>© 2026 TROYAN. РАБОТА ПО ПРОЕКТНОЙ ДЕЯТЕЛЬНОСТИ.</p>
+    </div>
+</footer>
+
+<script>
+    const burger = document.getElementById('burger');
+    const nav = document.getElementById('nav');
+
+    // Открытие/закрытие по кнопке бургера
+    burger.addEventListener('click', () => {
+        nav.classList.toggle('active');
+        burger.classList.toggle('active');
+    });
+
+    // Закрытие меню при клике на любую ссылку в меню
+    const navLinks = document.querySelectorAll('.nav-list a');
+    navLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            nav.classList.remove('active');
+            burger.classList.remove('active');
+        });
+    });
+</script>
+
+</body>
+</html>
